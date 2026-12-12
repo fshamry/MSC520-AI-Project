@@ -1,0 +1,29 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Local editor settings
+.vscode/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+~$*
+
+# Original downloaded archive (duplicate data)
+data/student+performance/
+
+# Local credentials and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key

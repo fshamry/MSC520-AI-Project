@@ -1,0 +1,6 @@
+Model,Metric,Mean,Standard_Deviation
+Dummy Classifier,accuracy,0.8458551157580283,0.0005974607916355623
+Dummy Classifier,precision,0.0,0.0
+Dummy Classifier,recall,0.0,0.0
+Dummy Classifier,f1,0.0,0.0
+Dummy Classifier,roc_auc,0.5,0.0

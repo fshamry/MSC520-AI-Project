@@ -1,0 +1,6 @@
+Model,Experiment,Metric,Mean,Standard_Deviation
+Tuned Neural Network,E1,accuracy,0.855470500373413,0.035021650102260486
+Tuned Neural Network,E1,precision,0.5527777777777778,0.19499855456390447
+Tuned Neural Network,E1,recall,0.2875,0.16105123408406408
+Tuned Neural Network,E1,f1,0.3631851851851852,0.1905682211534238
+Tuned Neural Network,E1,roc_auc,0.7596362330198537,0.060193112928795235

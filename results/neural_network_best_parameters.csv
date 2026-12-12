@@ -1,0 +1,4 @@
+Parameter,Value
+classifier__alpha,0.001
+classifier__hidden_layer_sizes,"(32,)"
+classifier__learning_rate_init,0.005

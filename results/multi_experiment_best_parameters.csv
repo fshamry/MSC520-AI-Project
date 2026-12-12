@@ -1,0 +1,15 @@
+Experiment,Model,Parameter,Value
+E2,Random Forest,classifier__class_weight,balanced
+E2,Random Forest,classifier__max_depth,10
+E2,Random Forest,classifier__min_samples_leaf,5
+E2,Random Forest,classifier__n_estimators,100
+E2,Neural Network,classifier__alpha,0.1
+E2,Neural Network,classifier__hidden_layer_sizes,"(32,)"
+E2,Neural Network,classifier__learning_rate_init,0.005
+E3,Random Forest,classifier__class_weight,balanced
+E3,Random Forest,classifier__max_depth,10
+E3,Random Forest,classifier__min_samples_leaf,3
+E3,Random Forest,classifier__n_estimators,100
+E3,Neural Network,classifier__alpha,0.001
+E3,Neural Network,classifier__hidden_layer_sizes,"(16,)"
+E3,Neural Network,classifier__learning_rate_init,0.005
